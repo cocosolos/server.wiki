@@ -6,7 +6,7 @@ The fastest way to get started is through Docker.
 
 Checking out the repository with Git is not required for this method.
 
-* Create a file named `docker-compose.yml` using the [example in the README](https://github.com/LandSandBoat/server/tree/base/docker#via-docker-compose) (consider changing the passwords at the top).
+* Create a file named `docker-compose.yml` using the [example in the README](https://github.com/cocosolos/server/tree/base/docker#via-docker-compose) (consider changing the passwords at the top).
   * You can put this in an empty folder.
 
 * Run the following command to install meshes:
